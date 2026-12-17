@@ -6,12 +6,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 Picked from a 24-candidate pool across six premise clusters,
 prescreened by a local selector and a dual-judge tournament.
 Five finalists are committed as successive revisions, champion
-last. This revision: 1, contract shelter.
+last. This revision: 2, dan table.
 """
 
 import os
 
-LINE = "My contract said 'shelter', not 'be opened against the wind, dragged through puddles, then blamed for dripping'."
+LINE = "I was under the restaurant table where you told Dan 'I never lose anything'; the waiter found me before dessert."
 
 
 def main() -> None:
