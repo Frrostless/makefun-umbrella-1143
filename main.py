@@ -5,7 +5,7 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 24-candidate pool across six premise
 clusters, prescreened with a local selector and a dual-judge
 tournament; five finalists are committed as successive revisions,
-champion last. This revision: scaffold.
+champion last. This revision: 1, contract shelter.
 """
 
 import os
