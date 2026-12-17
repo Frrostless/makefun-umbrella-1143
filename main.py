@@ -5,12 +5,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 24-candidate pool across six premise
 clusters, prescreened with a local selector and a dual-judge
 tournament; five finalists are committed as successive revisions,
-champion last. This revision: 2, dan table.
+champion last. This revision: 3, cheap one.
 """
 
 import os
 
-LINE = "I was under the restaurant table where you told Dan 'I never lose anything'; the waiter found me before dessert."
+LINE = "Nine years I stood over you in the rain; you still introduce me as 'the cheap one from the station'."
 
 
 def main() -> None:
