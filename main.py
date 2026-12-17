@@ -5,12 +5,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 24-candidate pool across six premise
 clusters, prescreened with a local selector and a dual-judge
 tournament; five finalists are committed as successive revisions,
-champion last. This revision: 4, three taxis.
+champion last. This revision: 5, weather app 8:04.
 """
 
 import os
 
-LINE = "You left me in 3 taxis, 2 cafes and one ex's hallway; the rain was the first time I got to leave you."
+LINE = 'I saw the weather app open on your phone at 8:04; you still left without me, so I left without you.'
 
 
 def main() -> None:
