@@ -6,12 +6,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 Picked from a 24-candidate pool across six premise clusters,
 prescreened by a local selector and a dual-judge tournament.
 Five finalists are committed as successive revisions, champion
-last. This revision: 3, cheap one.
+last. This revision: 4, three taxis.
 """
 
 import os
 
-LINE = "Nine years I stood over you in the rain; you still introduce me as 'the cheap one from the station'."
+LINE = "You left me in 3 taxis, 2 cafes and one ex's hallway; the rain was the first time I got to leave you."
 
 
 def main() -> None:
